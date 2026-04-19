@@ -1,0 +1,42 @@
+{
+  "name": "@surfrank/mcp-server",
+  "version": "0.1.0",
+  "description": "Model Context Protocol server for SurfRank — let any MCP-compatible AI agent (Claude Desktop, Claude Code, Cursor, Windsurf, ChatGPT connectors) call the SurfRank public API.",
+  "type": "module",
+  "bin": {
+    "surfrank-mcp": "src/index.js"
+  },
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "inspect": "npx @modelcontextprotocol/inspector node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "surfrank",
+    "ai-visibility",
+    "claude",
+    "cursor"
+  ],
+  "license": "MIT",
+  "author": "SurfRank Pte. Ltd.",
+  "homepage": "https://surfrank.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SurfRankAI/mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SurfRankAI/mcp-server/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  }
+}
