@@ -22,7 +22,7 @@ The **Model Context Protocol** is an open standard from Anthropic that lets AI a
 
 ## What you can ask your agent once this is connected
 
-> 💬 *"Create a SurfRank project for acme.com in the SaaS industry, then track these 10 keywords…"*
+> 💬 *"Create a SurfRank project for surfrank.ai in the SaaS industry, then track these 10 keywords…"*
 
 > 💬 *"What did my latest AI visibility report show? Which engines are missing my brand?"*
 
